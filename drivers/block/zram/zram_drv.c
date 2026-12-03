@@ -33,6 +33,7 @@
 #include <linux/debugfs.h>
 #include <linux/cpuhotplug.h>
 #include <linux/part_stat.h>
+#include <linux/sched/task.h>
 
 #include "zram_drv.h"
 
@@ -1034,6 +1035,9 @@ static ssize_t comp_algorithm_store(struct device *dev,
 
 	if (!zcomp_available_algorithm(compressor))
 		return -EINVAL;
+
+	if (task_is_booster(current))
+		return -EPERM;
 
 	down_write(&zram->init_lock);
 	if (init_done(zram)) {
