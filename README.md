@@ -10,6 +10,8 @@ to support this specific `SoC` and `OEM`.
 - 🔗 [Github Releases (Preferred)](https://github.com/chknkernel/device_xiaomi_amethyst-kernel/releases/latest)
 - 🔗 [SourceForge mirror](https://sourceforge.net/projects/xiaomi-amethyst-chknkernel/files/)
 
+![GitHub Release](https://img.shields.io/github/v/release/chknkernel/device_xiaomi_amethyst-kernel?include_prereleases&display_name=release&style=flat&logoColor=white&label=Latest%20version%3A&labelColor=black&color=black)
+
 ## 💡 What about KSU/KSU-N/SukiSU/..?
 KernelSU developers state that the GKI mode is no longer maintained,
 and the [release distribution of GKI images/zips has been stopped](https://kernelsu.org/guide/installation.html#introduction).
