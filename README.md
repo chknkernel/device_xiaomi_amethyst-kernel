@@ -45,7 +45,7 @@ i will be appending to this list every time i find something:
 I'd like to credit these people for some changes that have been applicable for this device,
 and were cherry-picked:
 
-- [kerneltoast](https://github.com/kerneltoast) - [Pzqqt](https://github.com/Pzqqt)
+- [kerneltoast](https://github.com/kerneltoast) - [Pzqqt](https://github.com/Pzqqt) - [WildKernels](https://github.com/WildKernels/kernel_patches)
 - [ztc1997](https://github.com/ztc1997) - [arter97](https://github.com/arter97) - [kdrag0n](https://github.com/kdrag0n)
 
 If you found some of [my own authored](https://stackoverflow.com/a/18754896) commits useful, i'd appreciate some credit as well.
