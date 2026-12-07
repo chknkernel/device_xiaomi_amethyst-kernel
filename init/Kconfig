@@ -150,6 +150,14 @@ config DROIDSPACES_SUPPORT
 	select TMPFS_POSIX_ACL
 	select TMPFS_XATTR
 
+config NTSYNC_SUPPORT
+	bool "NTSync support"
+	select NTSYNC
+
+config PWRKEY_SYNC_SUPPORT
+	bool "PWRKey-Sync support"
+	select INPUT_PWRKEY_SYNC
+
 endmenu
 
 menu "General setup"
